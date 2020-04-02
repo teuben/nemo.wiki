@@ -1,1 +1,1 @@
-Welcome to the nemo wiki! Right now the wiki is not used.
+Welcome to the NEMO wiki! Right now the wiki is not used.
