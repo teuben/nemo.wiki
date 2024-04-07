@@ -1,0 +1,1 @@
+The table V2 I/O library has made it a lot easier to interact with tables, though there remains a difference between in-memory and streaming tables.
