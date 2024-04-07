@@ -1,0 +1,1 @@
+The new **nemovar** program can maintain NEMO variables, and also interact with **nemopars**
